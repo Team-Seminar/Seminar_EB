@@ -3,8 +3,8 @@
 #include "led.h"
 
 #define RED_GPIO GPIO_NUM_23
-#define GREEN_GPIO GPIO_NUM_33
-#define BLUE_GPIO GPIO_NUM_32
+#define GREEN_GPIO GPIO_NUM_32
+#define BLUE_GPIO GPIO_NUM_33
 
 void led_init(void) {                               //led 초기화
     gpio_reset_pin(RED_GPIO);

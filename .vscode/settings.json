@@ -1,45 +1,5 @@
 {
-  "C_Cpp.intelliSenseEngine": "default",
-  "idf.extensionActivationMode": "always",
-  "cmake.configureOnOpen": false,
-  "cmake.configureOnEdit": false,
-  "cmake.automaticReconfigure": false,
-  "cmake.autoSelectActiveFolder": false,
-  "cmake.options.advanced": {
-    "build": {
-      "statusBarVisibility": "inherit",
-      "inheritDefault": "hidden"
-    },
-    "launch": {
-      "statusBarVisibility": "inherit",
-      "inheritDefault": "hidden"
-    },
-    "debug": {
-      "statusBarVisibility": "inherit",
-      "inheritDefault": "hidden"
-    }
-  },
-<<<<<<< HEAD
-  "idf.openOcdConfigs": [
-    "board/esp32-wrover-kit-3.3v.cfg"
-  ],
-=======
-  "idf.openOcdConfigs": ["board/esp32-wrover-kit-3.3v.cfg"],
->>>>>>> ee8997a13354f517a8850e8bdc05c4a3e074948c
-  "idf.currentSetup": "C:\\esp\\v6.1\\esp-idf",
-  "idf.customExtraVars": {
-    "IDF_TARGET": "esp32"
-  },
-  "clangd.path": "C:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
-  "clangd.arguments": [
-    "--background-index",
-    "--query-driver=**",
-    "--compile-commands-dir=c:\\Users\\User\\Desktop\\project\\SMN\\build"
-  ],
-  "idf.flashType": "UART",
-<<<<<<< HEAD
-  "idf.port": "COM11"
-=======
-  "idf.port": "COM7"
->>>>>>> ee8997a13354f517a8850e8bdc05c4a3e074948c
+    "idf.currentSetup": "C:\\esp\\v6.1\\esp-idf",
+    "idf.port": "COM11",
+    "idf.flashType": "UART"
 }
