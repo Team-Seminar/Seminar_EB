@@ -92,5 +92,5 @@ void input_password(char *password) {           //4자리 비밀번호 입력 �
         lcd_print(text);
     }
     password[4] = '\0';
-    vTaskDelay(pdMS_TO_TICKS(500));
+    vTaskDelay(pdMS_TO_TICKS(3000));
 }

@@ -54,7 +54,7 @@ void lcd_init(void) {           //lcd 초기화 함수
 
 void lcd_write_byte(uint8_t data) {             // 데이터를 I2C로 전송하는 함수
     ESP_ERROR_CHECK(i2c_master_transmit( // 데이터를 i2c로 1바이트 전송
-        lcd_dev, &data, 1, pdMS_TO_TICKS(1000))
+2        lcd_dev, &data, 1, pdMS_TO_TICKS(100))
     );
 }
 

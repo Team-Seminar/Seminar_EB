@@ -8,12 +8,14 @@
 #include "keypad.h"   
 #include "led.h"
 
-char PASSWORD[5] = { '1', '2', '3', '4', '\0'};
-
-char input_pw[5];
-
 void app_main (void)
 {
+    char PASSWORD[5] = { '1', '2', '3', '4', '\0'};
+
+    char input_pw[5];
+    
+    char trash;
+    
     lcd_init();
     keypad_init();
     led_init();
@@ -34,6 +36,7 @@ void app_main (void)
             lcd_print("Fail..");
         }
 
-    vTaskDelay(pdMS_TO_TICKS(3000));
+    vTaskDelay(pdMS_TO_TICKS(500));
+    trash = keypad_key();
     }
 }
