@@ -6,6 +6,7 @@
 
 #include "lcd.h"
 #include "keypad.h"   
+#include "led.h"
 
 char PASSWORD[5] = { '1', '2', '3', '4', '\0'};
 
@@ -15,19 +16,23 @@ void app_main (void)
 {
     lcd_init();
     keypad_init();
+    led_init();
     while(1) {
+    
+        led_off();
+        input_password(input_pw);
+        lcd_clear();
 
-    input_password(input_pw);
-    lcd_clear();
-
-    if (strcmp(input_pw, PASSWORD) == 0) {
-        lcd_set(4, 0);
-        lcd_print("Success!");
-    }
-    else {
-        lcd_set(5, 0);
-        lcd_print("Fail..");
-    }
+        if (strcmp(input_pw, PASSWORD) == 0) {
+            led_green_on();
+            lcd_set(4, 0);
+            lcd_print("Success!");
+        }
+        else {
+            led_red_on();
+            lcd_set(5, 0);
+            lcd_print("Fail..");
+        }
 
     vTaskDelay(pdMS_TO_TICKS(3000));
     }
